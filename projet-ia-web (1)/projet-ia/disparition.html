@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métiers en voie de disparition — IA &amp; Métiers</title>
+    <!-- Feuille de style commune aux trois pages de catégories -->
+    <link rel="stylesheet" href="css/style-categories.css">
+</head>
+<body>
+
+    <!-- ========== EN-TÊTE DE LA PAGE ========== -->
+    <!-- La classe "header-disparition" applique le dégradé rouge -->
+    <header class="header header-disparition">
+        <div class="header-contenu">
+            <h1 class="categorie-titre">🚫 Métiers en voie de disparition</h1>
+            <p class="categorie-intro">
+                Découvrez les métiers menacés par l'automatisation et l'intelligence artificielle,
+                et les pistes de reconversion pour s'adapter.
+            </p>
+            <a href="index.html" class="btn-retour">← Retour à l'accueil</a>
+        </div>
+    </header>
+
+
+    <!-- ========== MENU DE NAVIGATION INTERNE ========== -->
+    <!-- Les liens utilisent les ancres (#) pour accéder directement aux sections -->
+    <nav class="navbar">
+        <ul class="nav-liste">
+            <li><a href="index.html">🏠 Accueil</a></li>
+            <li><a href="#presentation">📋 Présentation</a></li>
+            <li><a href="#metiers">👔 Liste des métiers</a></li>
+            <li><a href="#competences">🔄 Reconversion</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- ========== DISPOSITION PRINCIPALE : Contenu + Aside (Flexbox) ========== -->
+    <div class="page-wrapper">
+
+        <!-- Zone de contenu principal -->
+        <main class="contenu-principal">
+
+            <!-- ---- SECTION 1 : Présentation des technologies ---- -->
+            <!-- L'attribut id="presentation" est utilisé par le lien #presentation du menu -->
+            <section id="presentation" class="section">
+                <h2 class="section-titre">Présentation — Les technologies responsables</h2>
+
+                <div class="articles-container">
+
+                    <!-- Article 1 : OCR et automatisation documentaire -->
+                    <article class="article">
+                        <h3>La Reconnaissance Optique de Caractères (OCR) couplée à l'IA</h3>
+                        <p>
+                            La <strong>Reconnaissance Optique de Caractères (OCR)</strong> combinée à
+                            l'intelligence artificielle permet aujourd'hui de traiter automatiquement
+                            des milliers de documents en quelques secondes. Des systèmes comme
+                            <em>AWS Textract</em>, <em>Google Document AI</em> ou <em>Azure Form Recognizer</em>
+                            lisent, analysent et extraient des données de formulaires, factures et contrats
+                            sans intervention humaine.
+                        </p>
+                        <p>
+                            Cette technologie, autrefois limitée à la simple lecture de texte, intègre
+                            désormais la <strong>compréhension sémantique</strong> grâce aux LLM.
+                            Elle peut comprendre le contexte et prendre des décisions automatiquement.
+                            Cela menace directement les métiers de saisie de données et de traitement administratif.
+                        </p>
+                    </article>
+
+                    <!-- Article 2 : Agents vocaux et NLP -->
+                    <article class="article">
+                        <h3>Les Agents Virtuels et le Traitement du Langage Naturel (NLP)</h3>
+                        <p>
+                            Les <strong>agents vocaux et chatbots</strong> basés sur l'IA générative ont atteint
+                            un niveau de sophistication impressionnant. Des systèmes comme <em>ChatGPT</em>,
+                            <em>Google Duplex</em> ou les solutions de <em>Nuance Communications</em> peuvent
+                            mener des conversations téléphoniques naturelles, répondre à des questions complexes
+                            et résoudre des problèmes courants sans aide humaine.
+                        </p>
+                        <p>
+                            Le <strong>Traitement du Langage Naturel (NLP)</strong> permet à ces agents de
+                            comprendre les nuances du langage humain, les accents, les émotions et les intentions.
+                            Des entreprises comme <em>Klarna</em> ont rapporté que leurs agents IA gèrent
+                            désormais <strong>70 % de leurs interactions clients</strong>.
+                        </p>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- ---- SECTION 2 : Liste des métiers ---- -->
+            <section id="metiers" class="section">
+                <h2 class="section-titre">Liste des métiers en voie de disparition</h2>
+
+                <div class="cartes-container">
+
+                    <!-- Carte métier 1 : Opérateur de saisie -->
+                    <div class="carte carte-rouge">
+                        <div class="carte-entete">
+                            <span class="carte-icone">📊</span>
+                            <h3 class="carte-titre">Opérateur de saisie de données</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Professionnel chargé d'entrer manuellement
+                                des données dans des systèmes informatiques à partir de documents papier
+                                ou numériques (factures, formulaires, relevés bancaires…).
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> OCR avancé, automatisation
+                                de processus robotisés (RPA), agents IA spécialisés dans le traitement
+                                documentaire.
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> Les systèmes d'OCR modernes couplés à l'IA
+                                traitent des milliers de documents par heure avec un taux d'erreur
+                                inférieur à 1 %, rendant la saisie manuelle obsolète dans la plupart
+                                des entreprises.
+                            </p>
+                        </div>
+                        <div class="carte-pied risque-eleve">⚠️ Risque : Très élevé</div>
+                    </div>
+
+                    <!-- Carte métier 2 : Agent de centre d'appels -->
+                    <div class="carte carte-rouge">
+                        <div class="carte-entete">
+                            <span class="carte-icone">📞</span>
+                            <h3 class="carte-titre">Agent de centre d'appels</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Professionnel qui répond aux appels
+                                téléphoniques pour fournir des informations, résoudre des problèmes
+                                ou vendre des produits et services à des clients.
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> Agents vocaux IA génératifs,
+                                NLP, systèmes de reconnaissance vocale, chatbots conversationnels.
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> Les agents virtuels sont disponibles 24h/24,
+                                ne se fatiguent pas et traitent plusieurs appels simultanément.
+                                Selon le WEF, ce métier figure parmi les plus menacés d'ici 2030
+                                dans les économies développées.
+                            </p>
+                        </div>
+                        <div class="carte-pied risque-eleve">⚠️ Risque : Très élevé</div>
+                    </div>
+
+                    <!-- Carte métier 3 : Caissier -->
+                    <div class="carte carte-rouge">
+                        <div class="carte-entete">
+                            <span class="carte-icone">🛒</span>
+                            <h3 class="carte-titre">Caissier / Hôte de caisse</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Employé de commerce chargé d'enregistrer
+                                les achats, d'encaisser les paiements et d'accueillir les clients
+                                en point de vente.
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> Caisses automatiques,
+                                reconnaissance d'images et de produits, systèmes de paiement automatisés
+                                (concept <em>Amazon Go</em>).
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> Les supermarchés adoptent massivement les
+                                caisses automatiques. Amazon Go utilise des caméras et l'IA pour
+                                permettre des achats sans aucune caisse. En France, plus de
+                                <strong>35 000 caisses automatiques</strong> ont été installées
+                                ces 5 dernières années (Source : France Travail).
+                            </p>
+                        </div>
+                        <div class="carte-pied risque-eleve">⚠️ Risque : Élevé</div>
+                    </div>
+
+                    <!-- Carte métier 4 : Traducteur de documents simples -->
+                    <div class="carte carte-rouge">
+                        <div class="carte-entete">
+                            <span class="carte-icone">🌍</span>
+                            <h3 class="carte-titre">Traducteur de documents standards</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Professionnel qui traduit des textes
+                                d'une langue à une autre, notamment des documents techniques,
+                                commerciaux ou administratifs simples et répétitifs.
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> Modèles de traduction
+                                neuronale (<em>DeepL</em>, <em>Google Translate</em>),
+                                LLM multilingues comme GPT-4.
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> Pour les traductions standardisées et techniques,
+                                l'IA atteint une qualité proche de l'humain. La traduction littéraire
+                                et créative reste un domaine humain, mais les documents simples sont
+                                désormais quasi entièrement automatisables.
+                            </p>
+                        </div>
+                        <div class="carte-pied risque-moyen">⚠️ Risque : Modéré à élevé</div>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- ---- SECTION 3 : Reconversion ---- -->
+            <section id="competences" class="section">
+                <h2 class="section-titre">Reconversion — Comment évoluer ?</h2>
+                <p class="section-intro">
+                    Face à la menace de l'automatisation, voici les pistes de reconversion
+                    et les compétences à développer pour rester actif sur le marché du travail.
+                </p>
+
+                <!-- Cartes de compétences -->
+                <div class="competences-container">
+                    <div class="competence-carte">
+                        <h3>🔧 Superviser les outils IA</h3>
+                        <p>
+                            Apprendre à configurer, superviser et corriger les systèmes d'IA
+                            (ChatGPT, outils RPA, OCR) pour passer de l'exécution à la supervision.
+                            Ce profil de "gestionnaire de robots" est en forte demande.
+                        </p>
+                    </div>
+                    <div class="competence-carte">
+                        <h3>💼 Compétences relationnelles</h3>
+                        <p>
+                            Développer l'empathie, la gestion de conflits complexes et les relations
+                            humaines — des domaines où l'IA reste encore très limitée. Ces compétences
+                            dites "douces" (soft skills) deviennent essentielles.
+                        </p>
+                    </div>
+                    <div class="competence-carte">
+                        <h3>📊 Analyse de données</h3>
+                        <p>
+                            Se former à l'analyse de données, à la lecture de tableaux de bord
+                            et à l'interprétation des résultats produits par les systèmes automatisés.
+                            Des outils comme Excel, Power BI ou Tableau sont utiles.
+                        </p>
+                    </div>
+                    <div class="competence-carte">
+                        <h3>🎓 Reconversion vers le numérique</h3>
+                        <p>
+                            Explorer les programmes de reconversion vers des métiers émergents :
+                            technicien en maintenance de systèmes IA, gestionnaire de données,
+                            formateur numérique, support informatique.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Encadré avec les ressources de formation -->
+                <div class="encadre-info">
+                    <h3>📌 Ressources pour la reconversion professionnelle</h3>
+                    <ul>
+                        <li>
+                            <strong>France Travail</strong> (francetravail.fr) : programmes de formation
+                            financés pour les demandeurs d'emploi
+                        </li>
+                        <li>
+                            <strong>OpenClassrooms, Coursera</strong> : formations certifiantes en ligne
+                            accessibles à tous
+                        </li>
+                        <li>
+                            <strong>CPF</strong> (Mon Compte Formation) : budget formation personnelle
+                            utilisable librement
+                        </li>
+                        <li>
+                            <strong>AFPA, GRETA</strong> : organismes de formation professionnelle
+                            avec accompagnement personnalisé
+                        </li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- ========== ASIDE : Vidéo YouTube + Liens ========== -->
+        <aside class="aside">
+            <div class="aside-contenu">
+
+                <h3 class="aside-titre">📺 L'IA va-t-elle remplacer nos emplois ?</h3>
+
+                <!--
+                    VIDÉO YOUTUBE
+                    Pour remplacer cette vidéo :
+                    1. Chercher sur YouTube : "IA automatisation emplois remplacement"
+                    2. Ouvrir la vidéo → Partager → Intégrer
+                    3. Copier l'ID de la vidéo (suite de lettres après "embed/")
+                    4. Remplacer l'ID ci-dessous
+                -->
+                <div class="video-container">
+                    <iframe
+                        src="https://www.youtube.com/embed/pSHPFAZeY-I"
+                        title="L'IA va-t-elle remplacer nos emplois ?"
+                        frameborder="0"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <!-- Liens complémentaires dans l'aside -->
+                <div class="aside-info">
+                    <h4>🔗 Sources et lectures</h4>
+                    <ul>
+                        <li>
+                            <a href="https://www.weforum.org/agenda/2023/01/davos23-jobs-of-the-future/" target="_blank">
+                                WEF — Emplois du futur (2023)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.oecd.org/employment/automation-and-the-future-of-work.htm" target="_blank">
+                                OCDE — Automatisation et travail
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.mckinsey.com/featured-insights/future-of-work" target="_blank">
+                                McKinsey — Avenir du travail
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </aside>
+
+    </div><!-- fin .page-wrapper -->
+
+
+    <!-- ========== PIED DE PAGE (FOOTER) ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-colonne">
+                <h3 class="footer-titre">Sites spécialisés</h3>
+                <ul class="footer-liste">
+                    <li><a href="https://www.weforum.org" target="_blank" class="footer-lien">World Economic Forum</a></li>
+                    <li><a href="https://www.mckinsey.com/featured-insights/future-of-work" target="_blank" class="footer-lien">McKinsey — Avenir du travail</a></li>
+                    <li><a href="https://www.automation.com" target="_blank" class="footer-lien">Automation.com</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-colonne">
+                <h3 class="footer-titre">Ressources documentaires</h3>
+                <ul class="footer-liste">
+                    <li><a href="https://www.ilo.org" target="_blank" class="footer-lien">OIT — Perspectives de l'emploi</a></li>
+                    <li><a href="https://www.oecd-ilibrary.org" target="_blank" class="footer-lien">OCDE iLibrary</a></li>
+                    <li><a href="https://www.francetravail.fr" target="_blank" class="footer-lien">France Travail — Reconversion</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-colonne">
+                <h3 class="footer-titre">Navigation</h3>
+                <ul class="footer-liste">
+                    <li><a href="index.html" class="footer-lien">🏠 Accueil</a></li>
+                    <li><a href="transformation.html" class="footer-lien">🔄 Métiers en transformation</a></li>
+                    <li><a href="emergents.html" class="footer-lien">🌱 Métiers émergents</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 IA &amp; Métiers — Mini-projet Programmation Web 1</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,476 @@
+/* ============================================================
+   FEUILLE DE STYLE — PAGE PRINCIPALE (index.html)
+   Projet : IA & Métiers — Mini-projet Programmation Web 1
+   ============================================================ */
+
+
+/* ============================================================
+   VARIABLES CSS — Couleurs et valeurs réutilisables
+   ============================================================ */
+:root {
+    --bleu-fonce:    #1e3a6e;   /* Couleur principale bleue */
+    --violet:        #7b2d8b;   /* Couleur secondaire violette */
+    --bleu-clair:    #4a90d9;   /* Bleu intermédiaire */
+    --fond-clair:    #f4f6f9;   /* Fond de la page */
+    --blanc:         #ffffff;
+    --texte-fonce:   #2d3748;   /* Texte principal */
+    --texte-gris:    #4a5568;   /* Texte secondaire */
+    --rouge:         #c0392b;
+    --vert:          #27ae60;
+    --ombre:         0 2px 12px rgba(0, 0, 0, 0.1);
+    --rayon:         8px;        /* Arrondi des coins */
+    --transition:    0.3s ease;  /* Durée des animations au survol */
+}
+
+
+/* ============================================================
+   RÉINITIALISATION DE BASE
+   Supprime les marges et paddings par défaut du navigateur
+   ============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Les bordures sont incluses dans la largeur */
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fond-clair);
+    color: var(--texte-fonce);
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   EN-TÊTE (HEADER)
+   ============================================================ */
+.header {
+    background: linear-gradient(135deg, var(--bleu-fonce) 0%, var(--violet) 100%);
+    color: var(--blanc);
+    overflow: hidden;
+}
+
+/* Barre supérieure : logo + nom du site */
+/* Flexbox pour aligner le logo et le nom sur la même ligne */
+.header-top {
+    display: flex;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.logo {
+    font-size: 2.8rem;
+    /* Animation de rotation lente */
+    animation: rotation 8s linear infinite;
+}
+
+.nom-site {
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Zone centrale du header */
+.header-contenu {
+    text-align: center;
+    padding: 2.5rem 2rem;
+    /* Animation d'entrée du titre principal */
+    animation: apparition 1s ease-in-out;
+}
+
+.titre-principal {
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.sous-titre {
+    font-size: 1.1rem;
+    opacity: 0.85;
+    font-style: italic;
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* Bannière décorative en bas du header */
+.banniere {
+    background-color: rgba(0, 0, 0, 0.25);
+    padding: 1rem 2rem;
+}
+
+/* Flexbox pour espacer les trois catégories */
+.banniere-texte {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+
+/* ============================================================
+   NAVIGATION (NAVBAR)
+   Menu collant en haut de la page (position sticky)
+   ============================================================ */
+.navbar {
+    background-color: var(--bleu-fonce);
+    position: sticky;
+    top: 0;         /* Reste fixé en haut lors du défilement */
+    z-index: 100;   /* Au-dessus du reste du contenu */
+    box-shadow: var(--ombre);
+}
+
+/* Flexbox pour aligner les liens horizontalement */
+.nav-liste {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+}
+
+.nav-item {
+    flex: 1;
+    max-width: 300px;
+}
+
+.nav-lien {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 1rem 1.5rem;
+    color: var(--blanc);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.95rem;
+    /* Transition douce pour l'effet de survol */
+    transition: background-color var(--transition);
+    text-align: center;
+}
+
+/* Effets de survol — couleurs différentes par catégorie */
+.nav-lien.disparition:hover {
+    background-color: #c0392b;
+}
+.nav-lien.transformation:hover {
+    background-color: #2980b9;
+}
+.nav-lien.emergents:hover {
+    background-color: #27ae60;
+}
+
+.nav-icone {
+    font-size: 1.3rem;
+}
+
+
+/* ============================================================
+   CONTENU PRINCIPAL (MAIN / CONTAINER)
+   ============================================================ */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem 2rem;
+}
+
+.section {
+    margin-bottom: 3.5rem;
+}
+
+/* Titre de section — ligne décorative en dessous */
+.section-titre {
+    font-size: 1.8rem;
+    color: var(--bleu-fonce);
+    text-align: center;
+    margin-bottom: 0.4rem;
+    padding-bottom: 0.6rem;
+    border-bottom: 3px solid var(--violet);
+}
+
+.section-intro {
+    text-align: center;
+    color: var(--texte-gris);
+    margin-bottom: 1.5rem;
+    font-size: 0.95rem;
+}
+
+
+/* ============================================================
+   ARTICLES DE PRÉSENTATION GÉNÉRALE
+   ============================================================ */
+/* Flexbox avec retour à la ligne : 2 colonnes sur grand écran */
+.articles-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+}
+
+.article {
+    /* Chaque article prend environ 50% de la largeur */
+    flex: 1 1 calc(50% - 1.5rem);
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+    padding: 1.5rem;
+    box-shadow: var(--ombre);
+    border-left: 4px solid var(--violet);
+    /* Transition pour l'effet de survol */
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+/* L'article se soulève légèrement au survol */
+.article:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.article-titre {
+    font-size: 1.1rem;
+    color: var(--bleu-fonce);
+    margin-bottom: 0.8rem;
+}
+
+.article p {
+    color: var(--texte-gris);
+    margin-bottom: 0.5rem;
+    font-size: 0.95rem;
+}
+
+
+/* ============================================================
+   TABLEAU DES CATÉGORIES
+   ============================================================ */
+/* Wrapper pour le défilement horizontal sur petits écrans */
+.tableau-container {
+    overflow-x: auto;
+    margin-top: 1.5rem;
+    border-radius: var(--rayon);
+}
+
+.tableau {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: var(--blanc);
+    box-shadow: var(--ombre);
+}
+
+/* En-têtes du tableau */
+.tableau thead th {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    padding: 1rem 1.2rem;
+    text-align: left;
+    font-size: 0.95rem;
+    letter-spacing: 0.5px;
+}
+
+/* Cellules du corps du tableau */
+.tableau tbody td {
+    padding: 1rem 1.2rem;
+    border-bottom: 1px solid #e2e8f0;
+    vertical-align: middle;
+    font-size: 0.95rem;
+}
+
+/* Lignes alternées : une sur deux légèrement colorée */
+.tableau tbody tr:nth-child(even) {
+    background-color: #f7fafc;
+}
+
+/* Surlignage de la ligne au survol */
+.tableau tbody tr:hover {
+    background-color: #ebf4ff;
+    transition: background-color var(--transition);
+}
+
+/* Nom de catégorie en couleur */
+.ligne-disparition .categorie-nom { color: var(--rouge);  font-weight: bold; }
+.ligne-transformation .categorie-nom { color: var(--bleu-clair); font-weight: bold; }
+.ligne-emergents .categorie-nom { color: var(--vert); font-weight: bold; }
+
+.icone {
+    margin-right: 0.4rem;
+}
+
+/* Boutons dans le tableau */
+.btn-tableau {
+    display: inline-block;
+    padding: 0.5rem 1.1rem;
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.88rem;
+    font-weight: 600;
+    transition: background-color var(--transition), transform var(--transition);
+    white-space: nowrap;
+}
+
+/* Le bouton se colore en violet et grossit légèrement au survol */
+.btn-tableau:hover {
+    background-color: var(--violet);
+    transform: scale(1.05);
+}
+
+
+/* ============================================================
+   PIED DE PAGE (FOOTER)
+   ============================================================ */
+.footer {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    margin-top: 3rem;
+}
+
+/* Flexbox pour les 3 colonnes du footer */
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2.5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-colonne {
+    flex: 1 1 220px;
+}
+
+.footer-titre {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 1rem;
+    color: #90cdf4;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--violet);
+}
+
+.footer-liste {
+    list-style: none;
+}
+
+.footer-liste li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-lien {
+    color: #cbd5e0;
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: color var(--transition);
+}
+
+.footer-lien:hover {
+    color: var(--blanc);
+    text-decoration: underline;
+}
+
+.footer-texte {
+    color: #cbd5e0;
+    font-size: 0.88rem;
+    margin-bottom: 0.5rem;
+}
+
+/* Bas du footer : copyright */
+.footer-bas {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.25);
+    font-size: 0.85rem;
+    color: #a0aec0;
+}
+
+
+/* ============================================================
+   ANIMATIONS (@keyframes)
+   ============================================================ */
+
+/* Apparition progressive du titre (fondu + glissement vers le bas) */
+@keyframes apparition {
+    from {
+        opacity: 0;
+        transform: translateY(-25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Rotation lente du logo */
+@keyframes rotation {
+    from { transform: rotate(0deg); }
+    to   { transform: rotate(360deg); }
+}
+
+
+/* ============================================================
+   MEDIA QUERIES — RESPONSIVE DESIGN
+   Adaptation pour tablettes et téléphones
+   ============================================================ */
+
+/* Tablettes (largeur max 900px) */
+@media (max-width: 900px) {
+    .titre-principal {
+        font-size: 1.7rem;
+    }
+
+    /* Les articles passent en colonne unique */
+    .article {
+        flex: 1 1 100%;
+    }
+
+    /* La navigation passe en colonne */
+    .nav-liste {
+        flex-direction: column;
+    }
+
+    .nav-lien {
+        padding: 0.8rem 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+}
+
+/* Téléphones (largeur max 600px) */
+@media (max-width: 600px) {
+    .titre-principal {
+        font-size: 1.3rem;
+    }
+
+    .banniere-texte {
+        flex-direction: column;
+        gap: 0.5rem;
+        text-align: center;
+    }
+
+    .container {
+        padding: 1rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+    }
+
+    /* Réduction de la taille du texte dans le tableau */
+    .tableau {
+        font-size: 0.82rem;
+    }
+
+    .tableau thead th,
+    .tableau tbody td {
+        padding: 0.6rem 0.8rem;
+    }
+
+    .btn-tableau {
+        padding: 0.4rem 0.7rem;
+        font-size: 0.8rem;
+    }
+}
