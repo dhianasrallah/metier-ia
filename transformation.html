@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Métiers en transformation — IA &amp; Métiers</title>
+    <!-- Feuille de style commune aux trois pages de catégories -->
+    <link rel="stylesheet" href="css/style-categories.css">
+</head>
+<body>
+
+    <!-- ========== EN-TÊTE DE LA PAGE ========== -->
+    <!-- La classe "header-transformation" applique le dégradé bleu -->
+    <header class="header header-transformation">
+        <div class="header-contenu">
+            <h1 class="categorie-titre">🔄 Métiers en transformation</h1>
+            <p class="categorie-intro">
+                Découvrez les métiers qui évoluent grâce à l'IA, où l'humain et la machine
+                collaborent pour de meilleures performances.
+            </p>
+            <a href="index.html" class="btn-retour">← Retour à l'accueil</a>
+        </div>
+    </header>
+
+
+    <!-- ========== MENU DE NAVIGATION INTERNE ========== -->
+    <!-- Les liens utilisent les ancres (#) pour accéder directement aux sections -->
+    <nav class="navbar">
+        <ul class="nav-liste">
+            <li><a href="index.html">🏠 Accueil</a></li>
+            <li><a href="#presentation">📋 Présentation</a></li>
+            <li><a href="#metiers">👔 Liste des métiers</a></li>
+            <li><a href="#competences">🎯 Compétences</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- ========== DISPOSITION PRINCIPALE : Contenu + Aside (Flexbox) ========== -->
+    <div class="page-wrapper">
+
+        <!-- Zone de contenu principal -->
+        <main class="contenu-principal">
+
+            <!-- ---- SECTION 1 : Présentation des technologies ---- -->
+            <section id="presentation" class="section">
+                <h2 class="section-titre">Présentation — Les technologies qui transforment les métiers</h2>
+
+                <div class="articles-container">
+
+                    <!-- Article 1 : Machine Learning et analyse d'images -->
+                    <article class="article">
+                        <h3>Le Machine Learning et la Vision par Ordinateur</h3>
+                        <p>
+                            Le <strong>Machine Learning (ML)</strong> et la <strong>vision par ordinateur</strong>
+                            permettent aux machines d'analyser et d'interpréter des images, des radiographies,
+                            des IRM et d'autres données visuelles avec une précision parfois supérieure
+                            à celle d'un expert humain. Des modèles comme <em>AlphaFold</em> de DeepMind
+                            ont révolutionné la biologie moléculaire.
+                        </p>
+                        <p>
+                            Ces technologies ne remplacent pas les professionnels de la santé, mais
+                            les <strong>augmentent</strong> : un radiologue assisté par l'IA peut
+                            traiter davantage de cas, réduire les erreurs de diagnostic et se concentrer
+                            sur les cas complexes. C'est ce que l'on appelle l'<em>intelligence augmentée</em>.
+                        </p>
+                    </article>
+
+                    <!-- Article 2 : IA générative et vibe coding -->
+                    <article class="article">
+                        <h3>L'IA Générative et l'Augmentation de la Productivité</h3>
+                        <p>
+                            L'<strong>IA générative</strong> (GPT-4, GitHub Copilot, Claude) transforme
+                            en profondeur les métiers créatifs et techniques. Elle permet aux développeurs,
+                            aux journalistes et aux designers de produire du contenu plus rapidement,
+                            de générer des idées et d'automatiser les tâches répétitives.
+                        </p>
+                        <p>
+                            Le concept de <strong>"vibe coding"</strong>, popularisé en 2024, décrit cette
+                            nouvelle façon de programmer en collaborant avec l'IA : le développeur décrit
+                            ce qu'il veut, l'IA génère le code, et l'humain supervise, corrige et améliore.
+                            La productivité peut être multipliée par <strong>2 à 10 fois</strong>
+                            selon les études de GitHub.
+                        </p>
+                    </article>
+
+                </div>
+            </section>
+
+
+            <!-- ---- SECTION 2 : Liste des métiers ---- -->
+            <section id="metiers" class="section">
+                <h2 class="section-titre">Liste des métiers en transformation</h2>
+
+                <div class="cartes-container">
+
+                    <!-- Carte métier 1 : Radiologue -->
+                    <div class="carte carte-bleue">
+                        <div class="carte-entete">
+                            <span class="carte-icone">🏥</span>
+                            <h3 class="carte-titre">Radiologue</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Médecin spécialisé qui analyse des
+                                images médicales (radiographies, IRM, scanners) pour diagnostiquer
+                                des maladies et orienter les traitements.
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> Deep Learning pour l'analyse
+                                d'images médicales (systèmes comme <em>Aidoc</em>, <em>Zebra Medical Vision</em>),
+                                vision par ordinateur, réseaux de neurones convolutifs (CNN).
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> L'IA peut détecter des tumeurs et anomalies
+                                parfois indécelables par l'œil humain. Le radiologue évolue vers un rôle
+                                de superviseur et d'interprète de second niveau, se concentrant sur les
+                                cas complexes et la relation patient.
+                            </p>
+                        </div>
+                        <div class="carte-pied impact-fort">🔄 Transformation : Profonde</div>
+                    </div>
+
+                    <!-- Carte métier 2 : Développeur web -->
+                    <div class="carte carte-bleue">
+                        <div class="carte-entete">
+                            <span class="carte-icone">💻</span>
+                            <h3 class="carte-titre">Développeur web</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Professionnel qui conçoit, développe et
+                                maintient des sites web et des applications en utilisant des langages
+                                de programmation (HTML, CSS, JavaScript, Python, etc.).
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> GitHub Copilot, ChatGPT,
+                                Cursor, Claude — outils de génération et de complétion de code basés
+                                sur les LLM (vibe coding).
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> Le développeur utilise l'IA comme un
+                                "copilote" pour générer des blocs de code, détecter des bugs et
+                                documenter son travail. La valeur se déplace vers l'architecture,
+                                la créativité et la compréhension du besoin client plutôt que
+                                la simple écriture de code.
+                            </p>
+                        </div>
+                        <div class="carte-pied impact-fort">🔄 Transformation : Significative</div>
+                    </div>
+
+                    <!-- Carte métier 3 : Journaliste -->
+                    <div class="carte carte-bleue">
+                        <div class="carte-entete">
+                            <span class="carte-icone">📰</span>
+                            <h3 class="carte-titre">Journaliste</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Professionnel de l'information qui
+                                recueille, vérifie, analyse et publie des informations sur des
+                                événements d'actualité via différents médias.
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> LLM pour la rédaction
+                                automatique (Associated Press utilise l'IA pour les articles
+                                financiers et sportifs), outils de vérification des faits,
+                                analyse de données massives.
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> L'IA automatise les articles standardisés
+                                (résultats sportifs, bilans financiers). Le journaliste se concentre
+                                sur le reportage d'investigation, l'analyse de fond, les interviews
+                                et la vérification des informations générées par l'IA.
+                            </p>
+                        </div>
+                        <div class="carte-pied impact-fort">🔄 Transformation : Modérée à forte</div>
+                    </div>
+
+                    <!-- Carte métier 4 : Avocat -->
+                    <div class="carte carte-bleue">
+                        <div class="carte-entete">
+                            <span class="carte-icone">⚖️</span>
+                            <h3 class="carte-titre">Avocat / Juriste</h3>
+                        </div>
+                        <div class="carte-corps">
+                            <p>
+                                <strong>Description :</strong> Professionnel du droit qui conseille
+                                ses clients, rédige des contrats et les représente devant les
+                                tribunaux.
+                            </p>
+                            <p>
+                                <strong>Technologie IA concernée :</strong> Outils de recherche
+                                juridique par IA (<em>Harvey AI</em>, <em>Lexis+ AI</em>),
+                                LLM pour la rédaction de contrats, analyse prédictive des décisions
+                                judiciaires.
+                            </p>
+                            <p>
+                                <strong>Impact :</strong> L'IA accélère la recherche de jurisprudence,
+                                la rédaction de documents standards et l'analyse contractuelle.
+                                L'avocat se concentre sur la stratégie, la plaidoirie et la relation
+                                client — des aspects que l'IA ne peut pas remplacer.
+                            </p>
+                        </div>
+                        <div class="carte-pied impact-fort">🔄 Transformation : Significative</div>
+                    </div>
+
+                </div>
+            </section>
+
+
+            <!-- ---- SECTION 3 : Compétences à acquérir ---- -->
+            <section id="competences" class="section">
+                <h2 class="section-titre">Principales compétences à acquérir</h2>
+                <p class="section-intro">
+                    Pour rester compétitif dans un métier en transformation,
+                    voici les compétences clés à développer.
+                </p>
+
+                <div class="competences-container">
+                    <div class="competence-carte">
+                        <h3>🤖 Maîtriser les outils IA de son secteur</h3>
+                        <p>
+                            Connaître et utiliser efficacement les outils IA spécifiques à son
+                            domaine : GitHub Copilot pour les développeurs, outils de diagnostic
+                            IA pour les médecins, LLM pour les journalistes. L'IA doit devenir
+                            un réflexe dans le workflow quotidien.
+                        </p>
+                    </div>
+                    <div class="competence-carte">
+                        <h3>✍️ Prompt Engineering</h3>
+                        <p>
+                            Apprendre à rédiger des instructions précises et efficaces pour les
+                            modèles d'IA (<em>prompting</em>) afin d'obtenir des résultats de qualité.
+                            Cette compétence est transversale et applicable dans tous les métiers
+                            en transformation.
+                        </p>
+                    </div>
+                    <div class="competence-carte">
+                        <h3>🧪 Esprit critique et vérification</h3>
+                        <p>
+                            L'IA peut produire des erreurs ou des hallucinations. Développer
+                            un œil critique pour vérifier les sorties de l'IA et comprendre
+                            ses limites est fondamental pour maintenir la qualité du travail
+                            et la responsabilité professionnelle.
+                        </p>
+                    </div>
+                    <div class="competence-carte">
+                        <h3>🤝 Collaboration humain-machine</h3>
+                        <p>
+                            Savoir déléguer les tâches automatisables à l'IA et se concentrer
+                            sur ce que l'humain fait de mieux : créativité, empathie, jugement
+                            éthique et prise de décision en contexte complexe. La valeur ajoutée
+                            humaine évolue, elle ne disparaît pas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="encadre-info">
+                    <h3>📌 Formations recommandées</h3>
+                    <ul>
+                        <li><strong>Coursera / DeepLearning.AI</strong> : spécialisation "AI for Everyone"</li>
+                        <li><strong>LinkedIn Learning</strong> : formations aux outils IA par secteur</li>
+                        <li><strong>OpenAI Prompt Engineering Guide</strong> : documentation officielle</li>
+                        <li><strong>Google Cloud Skills Boost</strong> : certifications IA et machine learning</li>
+                    </ul>
+                </div>
+
+            </section>
+
+        </main>
+
+
+        <!-- ========== ASIDE : Vidéo YouTube + Liens ========== -->
+        <aside class="aside">
+            <div class="aside-contenu">
+
+                <h3 class="aside-titre">📺 L'IA transforme nos métiers</h3>
+
+                <!--
+                    VIDÉO YOUTUBE
+                    Pour remplacer cette vidéo :
+                    1. Chercher : "IA transformation métiers collaboration humain machine"
+                    2. Ouvrir la vidéo → Partager → Intégrer
+                    3. Remplacer l'ID après "embed/"
+                -->
+                <div class="video-container">
+                    <iframe
+                        src="https://www.youtube.com/embed/Z-V2Z4J4fEg"
+                        title="L'IA transforme nos métiers"
+                        frameborder="0"
+                        loading="lazy"
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                        allowfullscreen>
+                    </iframe>
+                </div>
+
+                <div class="aside-info">
+                    <h4>🔗 Sources et lectures</h4>
+                    <ul>
+                        <li>
+                            <a href="https://github.blog/2022-09-07-research-quantifying-github-copilots-impact-on-developer-productivity-and-happiness/" target="_blank">
+                                GitHub — Étude Copilot (2022)
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.weforum.org/agenda/2020/10/top-10-work-skills-of-tomorrow-how-long-it-takes-to-learn-them/" target="_blank">
+                                WEF — Compétences de demain
+                            </a>
+                        </li>
+                        <li>
+                            <a href="https://www.mckinsey.com/featured-insights/future-of-work" target="_blank">
+                                McKinsey — Avenir du travail
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+            </div>
+        </aside>
+
+    </div><!-- fin .page-wrapper -->
+
+
+    <!-- ========== PIED DE PAGE (FOOTER) ========== -->
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-colonne">
+                <h3 class="footer-titre">Sites spécialisés</h3>
+                <ul class="footer-liste">
+                    <li><a href="https://www.weforum.org" target="_blank" class="footer-lien">World Economic Forum</a></li>
+                    <li><a href="https://github.blog" target="_blank" class="footer-lien">GitHub Blog — IA et développement</a></li>
+                    <li><a href="https://deepmind.google" target="_blank" class="footer-lien">Google DeepMind</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-colonne">
+                <h3 class="footer-titre">Ressources documentaires</h3>
+                <ul class="footer-liste">
+                    <li><a href="https://www.oecd.org" target="_blank" class="footer-lien">OCDE — Emploi et IA</a></li>
+                    <li><a href="https://www.mckinsey.com" target="_blank" class="footer-lien">McKinsey & Company</a></li>
+                    <li><a href="https://arxiv.org/cs.AI" target="_blank" class="footer-lien">arXiv — Publications IA</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-colonne">
+                <h3 class="footer-titre">Navigation</h3>
+                <ul class="footer-liste">
+                    <li><a href="index.html" class="footer-lien">🏠 Accueil</a></li>
+                    <li><a href="disparition.html" class="footer-lien">🚫 Métiers en disparition</a></li>
+                    <li><a href="emergents.html" class="footer-lien">🌱 Métiers émergents</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bas">
+            <p>© 2026 IA &amp; Métiers — Mini-projet Programmation Web 1</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,598 @@
+/* ============================================================
+   FEUILLE DE STYLE COMMUNE — PAGES DES CATÉGORIES
+   (disparition.html | transformation.html | emergents.html)
+   Projet : IA & Métiers — Mini-projet Programmation Web 1
+   ============================================================ */
+
+
+/* ============================================================
+   VARIABLES CSS
+   ============================================================ */
+:root {
+    --bleu-fonce:    #1e3a6e;
+    --violet:        #7b2d8b;
+    --bleu-clair:    #4a90d9;
+    --fond-clair:    #f4f6f9;
+    --blanc:         #ffffff;
+    --texte-fonce:   #2d3748;
+    --texte-gris:    #4a5568;
+    --rouge:         #c0392b;
+    --rouge-clair:   #e74c3c;
+    --bleu-moyen:    #2980b9;
+    --vert:          #27ae60;
+    --vert-clair:    #2ecc71;
+    --ombre:         0 2px 12px rgba(0, 0, 0, 0.1);
+    --rayon:         8px;
+    --transition:    0.3s ease;
+}
+
+/* ============================================================
+   RÉINITIALISATION
+   ============================================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--fond-clair);
+    color: var(--texte-fonce);
+    line-height: 1.7;
+}
+
+
+/* ============================================================
+   EN-TÊTE (HEADER) — avec variantes de couleur par page
+   ============================================================ */
+.header {
+    color: var(--blanc);
+    padding: 2rem;
+    position: relative;
+    text-align: center;
+    /* Animation d'entrée */
+    animation: glissement 0.8s ease-in-out;
+}
+
+/* Couleur rouge pour la page "disparition" */
+.header-disparition {
+    background: linear-gradient(135deg, #8b0000 0%, #c0392b 60%, #e74c3c 100%);
+}
+
+/* Couleur bleue pour la page "transformation" */
+.header-transformation {
+    background: linear-gradient(135deg, var(--bleu-fonce) 0%, var(--bleu-moyen) 60%, var(--bleu-clair) 100%);
+}
+
+/* Couleur verte pour la page "émergents" */
+.header-emergents {
+    background: linear-gradient(135deg, #1a5c2a 0%, var(--vert) 60%, var(--vert-clair) 100%);
+}
+
+.header-contenu {
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+.categorie-titre {
+    font-size: 2rem;
+    font-weight: bold;
+    margin-bottom: 0.8rem;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.3);
+}
+
+.categorie-intro {
+    font-size: 1.05rem;
+    opacity: 0.9;
+    font-style: italic;
+}
+
+/* Bouton retour à l'accueil (en haut à gauche du header) */
+.btn-retour {
+    display: inline-block;
+    margin-top: 1.2rem;
+    padding: 0.5rem 1.2rem;
+    background-color: rgba(255, 255, 255, 0.2);
+    color: var(--blanc);
+    text-decoration: none;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+    transition: background-color var(--transition), transform var(--transition);
+}
+
+.btn-retour:hover {
+    background-color: rgba(255, 255, 255, 0.35);
+    transform: scale(1.04);
+}
+
+
+/* ============================================================
+   NAVIGATION INTERNE (avec ancres #)
+   ============================================================ */
+.navbar {
+    background-color: var(--bleu-fonce);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    box-shadow: var(--ombre);
+}
+
+/* Flexbox pour les liens horizontaux */
+.nav-liste {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+}
+
+.nav-liste li a {
+    display: block;
+    padding: 0.9rem 1.4rem;
+    color: var(--blanc);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.9rem;
+    transition: background-color var(--transition);
+    white-space: nowrap;
+}
+
+.nav-liste li a:hover {
+    background-color: var(--violet);
+}
+
+/* Lien actif (si on le veut souligné) */
+.nav-liste li a:focus {
+    outline: 2px solid var(--bleu-clair);
+    outline-offset: -2px;
+}
+
+
+/* ============================================================
+   DISPOSITION PRINCIPALE : CONTENU + ASIDE (Flexbox)
+   ============================================================ */
+.page-wrapper {
+    display: flex;         /* Contenu principal + aside côte à côte */
+    gap: 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 2rem;
+    align-items: flex-start;
+}
+
+/* Zone principale (sections) */
+.contenu-principal {
+    flex: 1;    /* Prend tout l'espace restant */
+    min-width: 0; /* Évite le débordement Flexbox */
+}
+
+
+/* ============================================================
+   SECTIONS
+   ============================================================ */
+.section {
+    margin-bottom: 3rem;
+    /* Ancrage doux : les liens internes ne cachent pas le contenu sous la navbar */
+    scroll-margin-top: 60px;
+}
+
+.section-titre {
+    font-size: 1.6rem;
+    color: var(--bleu-fonce);
+    margin-bottom: 0.5rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 3px solid var(--violet);
+}
+
+.section-intro {
+    color: var(--texte-gris);
+    font-size: 0.95rem;
+    margin-bottom: 1.2rem;
+    font-style: italic;
+}
+
+
+/* ============================================================
+   SECTION PRÉSENTATION — Articles
+   ============================================================ */
+.articles-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+}
+
+.article {
+    flex: 1 1 calc(50% - 1.2rem);  /* 2 colonnes */
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+    padding: 1.4rem;
+    box-shadow: var(--ombre);
+    border-left: 4px solid var(--violet);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.article:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+}
+
+.article h3 {
+    font-size: 1rem;
+    color: var(--bleu-fonce);
+    margin-bottom: 0.7rem;
+}
+
+.article p {
+    color: var(--texte-gris);
+    font-size: 0.93rem;
+    margin-bottom: 0.5rem;
+}
+
+
+/* ============================================================
+   SECTION LISTE DES MÉTIERS — Cartes de métiers
+   ============================================================ */
+/* Flexbox avec retour à la ligne pour les cartes */
+.cartes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    margin-top: 1.2rem;
+}
+
+.carte {
+    flex: 1 1 calc(50% - 1.5rem);  /* 2 colonnes */
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    overflow: hidden;
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+/* Les cartes se soulèvent au survol */
+.carte:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.16);
+}
+
+/* Variantes de couleur en haut de carte */
+.carte-rouge  { border-top: 4px solid var(--rouge); }
+.carte-bleue  { border-top: 4px solid var(--bleu-moyen); }
+.carte-verte  { border-top: 4px solid var(--vert); }
+
+/* En-tête de la carte */
+.carte-entete {
+    display: flex;
+    align-items: center;
+    gap: 0.8rem;
+    padding: 1rem 1.2rem 0.5rem;
+    background-color: #f7fafc;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.carte-icone {
+    font-size: 2rem;
+}
+
+.carte-titre {
+    font-size: 1rem;
+    color: var(--bleu-fonce);
+    font-weight: bold;
+}
+
+/* Corps de la carte */
+.carte-corps {
+    padding: 1rem 1.2rem;
+}
+
+.carte-corps p {
+    font-size: 0.9rem;
+    color: var(--texte-gris);
+    margin-bottom: 0.6rem;
+}
+
+.carte-corps p strong {
+    color: var(--texte-fonce);
+}
+
+/* Pied de carte : niveau de risque ou impact */
+.carte-pied {
+    padding: 0.5rem 1.2rem;
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.risque-eleve  { background-color: #fdf2f2; color: #c0392b; }
+.risque-moyen  { background-color: #fef9e7; color: #d35400; }
+.impact-fort   { background-color: #ebf5fb; color: #2980b9; }
+.impact-positif{ background-color: #eafaf1; color: #27ae60; }
+
+
+/* ============================================================
+   SECTION COMPÉTENCES / RECONVERSION
+   ============================================================ */
+/* Flexbox pour les cartes de compétences */
+.competences-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.2rem;
+    margin-top: 1.2rem;
+}
+
+.competence-carte {
+    flex: 1 1 calc(50% - 1.2rem);
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+    padding: 1.2rem 1.4rem;
+    box-shadow: var(--ombre);
+    border-top: 3px solid var(--bleu-clair);
+    transition: transform var(--transition);
+}
+
+.competence-carte:hover {
+    transform: translateY(-3px);
+}
+
+.competence-carte h3 {
+    font-size: 1rem;
+    color: var(--bleu-fonce);
+    margin-bottom: 0.6rem;
+}
+
+.competence-carte p {
+    font-size: 0.9rem;
+    color: var(--texte-gris);
+}
+
+/* Encadré informatif */
+.encadre-info {
+    margin-top: 1.5rem;
+    background-color: #ebf4ff;
+    border-left: 5px solid var(--bleu-clair);
+    border-radius: var(--rayon);
+    padding: 1.2rem 1.5rem;
+}
+
+.encadre-info h3 {
+    color: var(--bleu-fonce);
+    margin-bottom: 0.8rem;
+    font-size: 1rem;
+}
+
+.encadre-info ul {
+    padding-left: 1.5rem;
+    color: var(--texte-gris);
+    font-size: 0.9rem;
+}
+
+.encadre-info ul li {
+    margin-bottom: 0.4rem;
+}
+
+
+/* ============================================================
+   ASIDE — Vidéo YouTube et liens
+   ============================================================ */
+.aside {
+    width: 300px;          /* Largeur fixe */
+    flex-shrink: 0;        /* Ne rétrécit pas */
+    position: sticky;      /* Reste visible lors du défilement */
+    top: 70px;
+}
+
+.aside-contenu {
+    background-color: var(--blanc);
+    border-radius: var(--rayon);
+    box-shadow: var(--ombre);
+    overflow: hidden;
+}
+
+.aside-titre {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    padding: 0.9rem 1rem;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Conteneur de la vidéo — ratio 16/9 */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%;  /* 16:9 */
+    height: 0;
+    overflow: hidden;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* Liens dans l'aside */
+.aside-info {
+    padding: 1rem;
+}
+
+.aside-info h4 {
+    font-size: 0.9rem;
+    color: var(--bleu-fonce);
+    margin-bottom: 0.6rem;
+}
+
+.aside-info ul {
+    list-style: none;
+}
+
+.aside-info ul li {
+    margin-bottom: 0.4rem;
+}
+
+.aside-info ul li a {
+    color: var(--bleu-clair);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color var(--transition);
+}
+
+.aside-info ul li a:hover {
+    color: var(--violet);
+    text-decoration: underline;
+}
+
+
+/* ============================================================
+   PIED DE PAGE (FOOTER)
+   ============================================================ */
+.footer {
+    background-color: var(--bleu-fonce);
+    color: var(--blanc);
+    margin-top: 2rem;
+}
+
+.footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    padding: 2.5rem 2rem;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.footer-colonne {
+    flex: 1 1 200px;
+}
+
+.footer-titre {
+    font-size: 1rem;
+    font-weight: bold;
+    margin-bottom: 0.9rem;
+    color: #90cdf4;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--violet);
+}
+
+.footer-liste {
+    list-style: none;
+}
+
+.footer-liste li {
+    margin-bottom: 0.5rem;
+}
+
+.footer-lien {
+    color: #cbd5e0;
+    text-decoration: none;
+    font-size: 0.88rem;
+    transition: color var(--transition);
+}
+
+.footer-lien:hover {
+    color: var(--blanc);
+    text-decoration: underline;
+}
+
+.footer-bas {
+    text-align: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.25);
+    font-size: 0.85rem;
+    color: #a0aec0;
+}
+
+
+/* ============================================================
+   ANIMATIONS (@keyframes)
+   ============================================================ */
+
+/* Glissement d'entrée depuis le haut */
+@keyframes glissement {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Pulsation subtile sur les icônes */
+@keyframes pulsation {
+    0%   { transform: scale(1); }
+    50%  { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Classe d'animation pulsation (applicable à une carte ou icône) */
+.carte-icone {
+    display: inline-block;
+    animation: pulsation 2s ease-in-out infinite;
+}
+
+
+/* ============================================================
+   MEDIA QUERIES — RESPONSIVE DESIGN
+   ============================================================ */
+
+/* Tablettes (max 900px) */
+@media (max-width: 900px) {
+    /* Le contenu et l'aside passent en colonne */
+    .page-wrapper {
+        flex-direction: column;
+        padding: 1.5rem;
+    }
+
+    /* L'aside reprend toute la largeur */
+    .aside {
+        width: 100%;
+        position: static; /* Désactive le sticky sur mobile */
+    }
+
+    /* Les articles de présentation passent en colonne */
+    .article {
+        flex: 1 1 100%;
+    }
+
+    /* Les cartes de métiers passent en colonne */
+    .carte {
+        flex: 1 1 100%;
+    }
+
+    /* Les compétences passent en colonne */
+    .competence-carte {
+        flex: 1 1 100%;
+    }
+}
+
+/* Téléphones (max 600px) */
+@media (max-width: 600px) {
+    .categorie-titre {
+        font-size: 1.5rem;
+    }
+
+    .nav-liste {
+        flex-direction: column;
+    }
+
+    .nav-liste li a {
+        padding: 0.7rem 1rem;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: center;
+    }
+
+    .section-titre {
+        font-size: 1.3rem;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        padding: 1.5rem 1rem;
+    }
+}
